@@ -1,0 +1,43 @@
+\chapter{C++ Hexagon Projesi}
+\hypertarget{md_README}{}\label{md_README}\index{C++ Hexagon Projesi@{C++ Hexagon Projesi}}
+\label{md_README_autotoc_md0}%
+\Hypertarget{md_README_autotoc_md0}%
+ Bu proje, altıgen mimarisi kullanarak izleme verilerini işleyen ve gecikme hesaplamaları yapan bir C++ uygulamasıdır.\hypertarget{md_README_autotoc_md1}{}\doxysection{\texorpdfstring{Proje Yapısı}{Proje Yapısı}}\label{md_README_autotoc_md1}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{graph\ TD}
+\DoxyCodeLine{\ \ \ \ A[Application\ Layer]\ -\/-\/>\ B[Domain\ Layer]}
+\DoxyCodeLine{\ \ \ \ B\ -\/-\/>\ C[Infrastructure\ Layer]}
+\DoxyCodeLine{\ \ \ \ C\ -\/-\/>\ D[ZeroMQ\ Adapter]}
+\DoxyCodeLine{\ \ \ \ B\ -\/-\/>\ E[Track\ Data\ Processing]}
+\DoxyCodeLine{\ \ \ \ E\ -\/-\/>\ F[Delay\ Calculation]}
+
+\end{DoxyCode}
+\hypertarget{md_README_autotoc_md2}{}\doxysection{\texorpdfstring{Kurulum ve Derleme}{Kurulum ve Derleme}}\label{md_README_autotoc_md2}
+
+\begin{DoxyEnumerate}
+\item CMake ile projeyi derleyin\+: 
+\begin{DoxyCode}{0}
+\DoxyCodeLine{mkdir\ build}
+\DoxyCodeLine{cd\ build}
+\DoxyCodeLine{cmake\ ..}
+\DoxyCodeLine{make}
+
+\end{DoxyCode}
+
+\item Dökümantasyon oluşturmak için\+: 
+\begin{DoxyCode}{0}
+\DoxyCodeLine{doxygen}
+
+\end{DoxyCode}
+
+\end{DoxyEnumerate}\hypertarget{md_README_autotoc_md3}{}\doxysection{\texorpdfstring{API Referansı}{API Referansı}}\label{md_README_autotoc_md3}
+Detaylı API dökümantasyonu için {\ttfamily docs/html/index.\+html} dosyasını açın.\hypertarget{md_README_autotoc_md4}{}\doxysection{\texorpdfstring{Katkıda Bulunma}{Katkıda Bulunma}}\label{md_README_autotoc_md4}
+
+\begin{DoxyEnumerate}
+\item Bu depoyu forklayın
+\item Feature branch oluşturun ({\ttfamily git checkout -\/b feature/amazing-\/feature})
+\item Değişikliklerinizi commit edin (`git commit -\/m \textquotesingle{}Add some amazing feature'{\ttfamily )}
+\item {\ttfamily Branch\textquotesingle{}inizi push edin (}git push origin feature/amazing-\/feature\`{})
+\item Pull Request açın 
+\end{DoxyEnumerate}
